@@ -1,0 +1,13 @@
+{
+  "name": "kaltech-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kaltech Workspace - dashboard real-time C.E.O dan register data Crew (tanpa dependency)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
